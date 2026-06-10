@@ -1,4 +1,4 @@
-# Crypto Trading vs Market Sentiment Analysis 📊
+# Crypto Trading vs Market Sentiment Analysis 
 
 ## Overview
 
